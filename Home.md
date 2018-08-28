@@ -1,6 +1,6 @@
 # Challenges
 
-- [ ] Challenge 01 - Sum "A+B" - 1 pt.
+- [x] Challenge 01 - Sum "A+B" - 1 pt.
 - [ ] Challenge 02 - Sum of Several Numbers - 1 pt.
 - [ ] Challenge 03 - Sums of Pairs - 1 pt.
 - [ ] Challenge 04 - Minimum of Pairs - 2 pt.
