@@ -6,10 +6,10 @@
 - [x] Challenge 04 - Minimum of Pairs - 2 pt.
 - [x] Challenge 05 - Fahrenheit to Celsius - 2 pt.
 - [x] Challenge 06 - Multiples of 3 & 5 -  2 pt.
-- [ ] Challenge 07 - Vowels - 3 pt.
-- [ ] Challenge 08 - Weighted Sum of Digits - 3 pt.
-- [ ] Challenge 09 - FizzBuzz - 3 pt.
-- [ ] Challenge 10 - Fibonacci Evens Sequence - 5 pt.
+- [x] Challenge 07 - Vowels - 3 pt.
+- [x] Challenge 08 - Weighted Sum of Digits - 3 pt.
+- [x] Challenge 09 - FizzBuzz - 3 pt.
+- [x] Challenge 10 - Fibonacci Evens Sequence - 5 pt.
 - [ ] Challenge 11 - Palindromes - 3 pt.
 - [ ] Challenge 12 - Learning to Regress - 7 pt.
 - [ ] Challenge 13 - All Your Base8^2 - ???? pt.
