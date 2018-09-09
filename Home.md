@@ -10,11 +10,11 @@
 - [x] Challenge 08 - Weighted Sum of Digits - 3 pt.
 - [x] Challenge 09 - FizzBuzz - 3 pt.
 - [x] Challenge 10 - Fibonacci Evens Sequence - 5 pt.
-- [ ] Challenge 11 - Palindromes - 3 pt.
+- [x] Challenge 11 - Palindromes - 3 pt.
 - [ ] Challenge 12 - Learning to Regress - 7 pt.
 - [ ] Challenge 13 - All Your Base8^2 - ???? pt.
-- [ ] Challenge 14 - Catch the Fraudster - 7 pt.
-- [ ] Challenge 15 - Time to Harvest - 10 pt.
+- [x] Challenge 14 - Catch the Fraudster - 7 pt.
+- [x] Challenge 15 - Time to Harvest - 10 pt.
 - [ ] Challenge 16 - PDF Extraction - 20 pt.
 - [ ] Challenge 17 - Non-Standard Evaluation - 40 pt.
 - [ ] Challenge 18 - Your First Github PR - 40 pt.
