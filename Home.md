@@ -16,7 +16,7 @@
 - [x] Challenge 14 - Catch the Fraudster - 7 pt.
 - [x] Challenge 15 - Time to Harvest - 10 pt.
 - [ ] Challenge 16 - PDF Extraction - 20 pt.
-- [ ] Challenge 17 - Non-Standard Evaluation - 40 pt.
+- [x] Challenge 17 - Non-Standard Evaluation - 40 pt.
 - [ ] Challenge 18 - Your First Github PR - 40 pt.
 - [ ] Challenge 19 - Your First CRAN Package - 100 pt.
 
